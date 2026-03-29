@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - File Host</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <h1>File Host Login</h1>
+    {% if error %}
+    <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="post" class="auth-form">
+      <div class="field">
+        <label>Username</label>
+        <input type="text" name="username" required />
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <input type="password" name="password" required />
+      </div>
+      <button type="submit" class="btn primary">Login</button>
+      <p class="hint">
+        <a href="{{ url_for('register') }}">New Here? Create an account</a>
+      </p>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin"
+    },
+    {
+      "username": "keshav",
+      "password": "scrypt:32768:8:1$4LXhpO2jY6IbAnUK$f832877dd9b653e5a004d64d823abda93e02fee30d4e92dc54411b5adff71a154bfc5efae060bf02bc8691af64b908b001ccef63ba5666299b43dfde4a9a653d"
+    },
+    {
+      "username": "Sidhant69",
+      "password": "scrypt:32768:8:1$0G9APzbVdawTomJL$dbcdf1a14ee50c42a7cd4f4c0a24ad9edd0fc1bddf7c13d0423c97afc660b81acd52cee8d5340ac66d2216ed5a5476dca9a9ce92640e98c1196f6dde24379f1f"
+    },
+    {
+      "username": "Sidhant123",
+      "password": "scrypt:32768:8:1$I0chrBt5oapYYA23$f31093c22cafcd38b1084bc576bb001b60cda9090efa0472b48318c5deed9e69f266b69575124ae9463719f82869e4c6ac5f87cdfeea3d77696232b844c31f96"
+    }
+  ]
+}
