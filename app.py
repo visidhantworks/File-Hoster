@@ -4,7 +4,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 import os, json, re, secrets
 
 app = Flask(__name__)
-app.secret_key = "change_this_secret_key"
+app.secret_key = os.environ.get("SECRET_KEY", "dev-secret")
 
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 USER_UPLOADS_ROOT = os.path.join(BASE_DIR, "uploads")
@@ -167,4 +167,5 @@ def api_files():
 
 if __name__ == "__main__":
     init_defaults()
-    app.run(host="0.0.0.0", port=4545, debug=True)
+    port = int(os.environ.get("PORT", 4545))
+    app.run(host="0.0.0.0", port=port)
